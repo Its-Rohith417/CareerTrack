@@ -27,3 +27,4 @@ Thumbs.db
 # Logs
 *.log
 *.pem
+*.p12
