@@ -1,0 +1,28 @@
+
+# Java / Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# React / Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
