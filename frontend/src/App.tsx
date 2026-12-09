@@ -21,7 +21,7 @@ type Job = {
 
 type Page = 'Dashboard' | 'Applications' | 'Interviews' | 'Analytics' | 'Settings'
 
-const API = 'http://localhost:8081/api/applications'
+const API = `${import.meta.env.VITE_API_URL}/applications`
 
 const emptyForm = {
   company: '',
