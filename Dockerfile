@@ -19,6 +19,7 @@ FROM eclipse-temurin:21-jre
 WORKDIR /app
 
 COPY --from=build /app/target/*.jar app.jar
+
 COPY --from=build /app/tidb-truststore.p12 /app/tidb-truststore.p12
 
 EXPOSE 8081
